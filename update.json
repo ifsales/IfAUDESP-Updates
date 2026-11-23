@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.0.46",
-    "url":  "https://github.com/ifsales/IfAUDESP-Updates/releases/download/v1.0.0.46/IfAUDESP_Portable_1.0.0.46.zip",
-    "notes":  "Conferencia: Resultado em pilula com balao do motivo em todas as grades (mestre e detalhe); janela Motivo (clique no balao, F2 ou Ver motivo) com os apontamentos em cartoes, dados da linha, detalhe fora de OK e navegacao Anterior/Proxima pendencia. Quadro de Cargos aponta natureza Cargo/Emprego/Comissao, vaga negativa no Quadro SIP e AUDESP, cargo inicial = comissao, cargo atual fora da contagem e cadastro x historico; relatorio AUDESP x SIP casa trabalhadores pelo CPF. Reprocessar a Conferencia apos atualizar.",
-    "sha256":  "162fc0402e71f1dd00d021a91d194f3ae6f77af415e4ae2534f3002673b01e6b",
-    "installer":  "https://github.com/ifsales/IfAUDESP-Updates/releases/download/v1.0.0.46/IfAUDESP_Instalador_1.0.0.46.exe"
+    "version":  "1.0.0.67",
+    "url":  "https://github.com/ifsales/IfAUDESP-Updates/releases/download/v1.0.0.67/IfAUDESP_Portable_1.0.0.67.zip",
+    "notes":  "Concursos: Concurso facil em abas (passo a passo, retomar rascunho, conferencia em grade com acoes diretas, incluir/alterar atos), leitura de documentos com OCR para PDF escaneado, prorrogacao da validade, layout PHOENIX, motor de atos (portarias, convocacoes, desistencias), classificado repetido e escolha do classificado do admitido, alertas de casos complexos antes dos XML. Processo de Selecao por competencia; Admissao/Contratacao com PIS invalido fora do XML e escolha do cargo (admissao ou concurso); XML Concurso com cargo sem vagas. Aquisicao: Ajuste automatico em 3 passos. Configuracao de IA: escolher a IA instalada.",
+    "sha256":  "981dce77e05e58879d01814e3fa02dbf73b38ce4d1316ba20c909414349c2d99",
+    "installer":  "https://github.com/ifsales/IfAUDESP-Updates/releases/download/v1.0.0.67/IfAUDESP_Instalador_1.0.0.67.exe"
 }
