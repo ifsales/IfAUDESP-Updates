@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.0.67",
-    "url":  "https://github.com/ifsales/IfAUDESP-Updates/releases/download/v1.0.0.67/IfAUDESP_Portable_1.0.0.67.zip",
-    "notes":  "Concursos: Concurso facil em abas (passo a passo, retomar rascunho, conferencia em grade com acoes diretas, incluir/alterar atos), leitura de documentos com OCR para PDF escaneado, prorrogacao da validade, layout PHOENIX, motor de atos (portarias, convocacoes, desistencias), classificado repetido e escolha do classificado do admitido, alertas de casos complexos antes dos XML. Processo de Selecao por competencia; Admissao/Contratacao com PIS invalido fora do XML e escolha do cargo (admissao ou concurso); XML Concurso com cargo sem vagas. Aquisicao: Ajuste automatico em 3 passos. Configuracao de IA: escolher a IA instalada.",
-    "sha256":  "981dce77e05e58879d01814e3fa02dbf73b38ce4d1316ba20c909414349c2d99",
-    "installer":  "https://github.com/ifsales/IfAUDESP-Updates/releases/download/v1.0.0.67/IfAUDESP_Instalador_1.0.0.67.exe"
+    "version":  "1.0.0.85",
+    "url":  "https://github.com/ifsales/IfAUDESP-Updates/releases/download/v1.0.0.85/IfAUDESP_Portable_1.0.0.85.zip",
+    "notes":  "IfAUDESP 1.0.0.85: login liberado para @gbtomaz. Inclui as correcoes publicadas desde a 1.0.0.67 (ate a 1.0.0.84: cargo extinto no SIP sem extincao na AUDESP, ativos na AUDESP ao enviar a extincao, entre outras).",
+    "sha256":  "6eda4f1e6f853b43941af98375728c2b76d77cb9e9c724317387119339d71f24",
+    "installer":  "https://github.com/ifsales/IfAUDESP-Updates/releases/download/v1.0.0.85/IfAUDESP_Instalador_1.0.0.85.exe"
 }
