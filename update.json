@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.0.85",
-    "url":  "https://github.com/ifsales/IfAUDESP-Updates/releases/download/v1.0.0.85/IfAUDESP_Portable_1.0.0.85.zip",
-    "notes":  "IfAUDESP 1.0.0.85: login liberado para @gbtomaz. Inclui as correcoes publicadas desde a 1.0.0.67 (ate a 1.0.0.84: cargo extinto no SIP sem extincao na AUDESP, ativos na AUDESP ao enviar a extincao, entre outras).",
-    "sha256":  "6eda4f1e6f853b43941af98375728c2b76d77cb9e9c724317387119339d71f24",
-    "installer":  "https://github.com/ifsales/IfAUDESP-Updates/releases/download/v1.0.0.85/IfAUDESP_Instalador_1.0.0.85.exe"
+    "version":  "1.0.0.87",
+    "url":  "https://github.com/ifsales/IfAUDESP-Updates/releases/download/v1.0.0.87/IfAUDESP_Portable_1.0.0.87.zip",
+    "notes":  "IfAUDESP 1.0.0.87: login gbtomaz liberado sem o @. Inclui a 1.0.0.86: Remuneracao no leiaute AUDESP Atos de Pessoal 2026 v1.3 (CBO na Folha Ordinaria/Suplementar e conferencia da Matricula).",
+    "sha256":  "e00a957fada7982446e7cc8e991fc61f4c7561a208c74e816bc99d1cbf53068e",
+    "installer":  "https://github.com/ifsales/IfAUDESP-Updates/releases/download/v1.0.0.87/IfAUDESP_Instalador_1.0.0.87.exe"
 }
