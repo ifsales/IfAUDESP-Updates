@@ -1,25 +1,18 @@
 {
     "produto":  "IfAUDESP2",
-    "versao":  "2.5.0.1",
+    "versao":  "2.5.0.2",
     "data":  "2026-12-23",
-    "titulo":  "IfAUDESP 2 2.5.0.1",
-    "download":  "https://github.com/ifsales/IfAUDESP-Updates/releases/download/ifaudesp2-v2.5.0.1/IfAUDESP2_Setup_2.5.0.1.exe",
-    "arquivo":  "IfAUDESP2_Setup_2.5.0.1.exe",
-    "sha256":  "bafba18041c3601767a974f327b37b0e80f70d119d2eea8c4e0c9bb75bcb2604",
+    "titulo":  "IfAUDESP 2 2.5.0.2",
+    "download":  "https://github.com/ifsales/IfAUDESP-Updates/releases/download/ifaudesp2-v2.5.0.2/IfAUDESP2_Setup_2.5.0.2.exe",
+    "arquivo":  "IfAUDESP2_Setup_2.5.0.2.exe",
+    "sha256":  "4ba254484a54407c7aadac3199eeee16212d7f9b41c76955ef140264b053a95b",
     "portable":  {
-                     "arquivo":  "IfAUDESP2_Portable_2.5.0.1.zip",
-                     "download":  "https://github.com/ifsales/IfAUDESP-Updates/releases/download/ifaudesp2-v2.5.0.1/IfAUDESP2_Portable_2.5.0.1.zip",
-                     "sha256":  "084e0df13532fd24c86c507f30e8ea620e80560f20e50496e5694da2dbb9196b"
+                     "arquivo":  "IfAUDESP2_Portable_2.5.0.2.zip",
+                     "download":  "https://github.com/ifsales/IfAUDESP-Updates/releases/download/ifaudesp2-v2.5.0.2/IfAUDESP2_Portable_2.5.0.2.zip",
+                     "sha256":  "489497ef4f0045bd656f128e4b32a1d3aca92c76f6e28792fe517fb3dfdbc020"
                  },
     "obrigatoria":  true,
     "descricao":  [
-                      "Remuneração: trocar a data de pagamento na Folha depois de criar o arquivo do Pagamento é avisado antes do envio",
-                      "Remuneração: a coluna Pessoas das rubricas conta pessoas, e não lançamentos",
-                      "Remuneração: pacote de um envio anterior não é reaproveitado",
-                      "Processos de Seleção: convocação já enviada não é repetida na carga inicial",
-                      "Processos de Seleção: processos de modalidades diferentes com o mesmo número não se confundem",
-                      "Aquisição: o ato enviado leva os cargos e funções dele, e o cargo extinto leva os desligamentos, qualquer que seja o filtro da tela",
-                      "Aquisição: Desmarcar todos desmarca também o que o filtro esconde",
-                      "Aposentadoria/Pensão: trocar de mês ou de empresa com a explicação aberta não dá mais erro"
+                      "O sistema abre com a janela maximizada"
                   ]
 }
